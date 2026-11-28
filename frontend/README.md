@@ -82,10 +82,10 @@ Make sure you have [Node.js](https://nodejs.org/) (v16 or higher) and `npm` inst
 
 4. **Run the application**
    ```bash
-   # Start the backend server (from /server)
+   # Start the backend server (from /backend)
    npm start
 
-   # Start the frontend dev server (from /client)
+   # Start the frontend dev server (from /frontend)
    npm run dev
    ```
 
