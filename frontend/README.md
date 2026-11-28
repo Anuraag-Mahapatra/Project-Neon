@@ -58,18 +58,18 @@ Make sure you have [Node.js](https://nodejs.org/) (v16 or higher) and `npm` inst
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/project-neon.git
-   cd project-neon
+   git clone https://github.com/<your-username>/Project-Neon.git
+   cd Project-Neon
    ```
 
 2. **Install dependencies**
    ```bash
    # Install backend dependencies
-   cd server
+   cd backend
    npm install
 
    # Install frontend dependencies
-   cd ../client
+   cd frontend
    npm install
    ```
 
